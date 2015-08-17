@@ -9,3 +9,4 @@ Allows for compliant stickers with manual die cuts:
 * [StickerMule](https://www.stickermule.com/): United States.
 * [Diginate](https://www.diginate.com/): United Kingdom.
 * [Hexi](https://hexi.pics/): Japan.
+* [Typographus](http://www.typographus.de/): Germany.
