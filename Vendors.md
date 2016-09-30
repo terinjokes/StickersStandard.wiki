@@ -2,11 +2,11 @@ The following vendors are suggested by the community, and are known to have prod
 
 Has a template, product group, or other tooling to help create compliant stickers:
 
-* [StickerMule Hexagon Templates](https://www.stickermule.com/support/do-you-offer-hexagonal-sticker-templates): United States.
+* [Sticker Mule Hexagon Templates](https://www.stickermule.com/support/do-you-offer-hexagonal-sticker-templates): United States.
 
 Allows for compliant stickers with manual die cuts:
 
-* [StickerMule](https://www.stickermule.com/): United States.
+* [Sticker Mule](https://www.stickermule.com/): United States.
 * [Diginate](https://www.diginate.com/): United Kingdom.
 * [Hexi](https://hexi.pics/): Japan.
 * [Typographus](http://www.typographus.de/): Germany.
