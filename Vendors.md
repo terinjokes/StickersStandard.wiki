@@ -10,3 +10,4 @@ Allows for compliant stickers with manual die cuts:
 * [Diginate](https://www.diginate.com/): United Kingdom.
 * [Hexi](https://hexi.pics/): Japan.
 * [Typographus](http://www.typographus.de/): Germany.
+* [Stickerbauer](https://www.stickerbauer.ch): Switzerland
