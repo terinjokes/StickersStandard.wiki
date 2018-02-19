@@ -8,6 +8,6 @@ Allows for compliant stickers with manual die cuts:
 
 * [Sticker Mule](https://www.stickermule.com/): United States.
 * [Diginate](https://www.diginate.com/): United Kingdom.
-* [Hexi](https://hexi.pics/): Japan.
+* ~~[Hexi](https://hexi.pics/): Japan.~~ Service terminated November 24, 2017.
 * [Typographus](http://www.typographus.de/): Germany.
 * [Stickerbauer](https://www.stickerbauer.ch): Switzerland
