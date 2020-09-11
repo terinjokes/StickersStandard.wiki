@@ -3,6 +3,8 @@ The following vendors are suggested by the community, and are known to have prod
 Has a template, product group, or other tooling to help create compliant stickers:
 
 * [Sticker Mule Hexagon Templates](https://mule.to/hexagon-sticker-templates): United States.
+* [StickerYou](https://stickeryou.com): Toronto, Canada (ships to North America)
+
 
 Allows for compliant stickers with manual die cuts:
 
