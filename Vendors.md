@@ -5,7 +5,6 @@ Has a template, product group, or other tooling to help create compliant sticker
 * [Sticker Mule Hexagon Templates](https://mule.to/hexagon-sticker-templates): United States.
 * [StickerYou](https://stickeryou.com): Toronto, Canada (ships to North America)
 
-
 Allows for compliant stickers with manual die cuts:
 
 * [Sticker Mule](https://www.stickermule.com/): United States.
@@ -13,3 +12,4 @@ Allows for compliant stickers with manual die cuts:
 * ~~[Hexi](https://hexi.pics/): Japan.~~ Service terminated November 24, 2017.
 * [Typographus](http://www.typographus.de/): Germany.
 * [Stickerbauer](https://www.stickerbauer.ch): Switzerland
+* [Stickerapp](https://stickerapp.com/): Various countries
